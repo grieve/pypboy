@@ -1,12 +1,13 @@
 import pygame
 
-WIDTH = 480
-HEIGHT = 360
+WIDTH = 320
+HEIGHT = 240
 
-# OUTPUT_WIDTH = 480
-# OUTPUT_HEIGHT = 360
+# OUTPUT_WIDTH = 320
+# OUTPUT_HEIGHT = 240
 
-MAP_FOCUS = (-5.9347681, 54.5889076)
+#MAP_FOCUS = (-5.9347681, 54.5889076)
+MAP_FOCUS = (-102.3016145, 21.8841274)
 
 EVENTS = {
 	'SONG_END': pygame.USEREVENT + 1
@@ -25,18 +26,18 @@ ACTIONS = {
 	pygame.K_DOWN: "dial_down"
 }
 
-# Using GPIO.BOARD as mode
+# Using GPIO.BCM as mode
 GPIO_ACTIONS = {
-	22: "module_stats",
-	24: "module_items",
-	26: "module_data",
-	13:	"knob_1",
-	11: "knob_2",
-	7: "knob_3",
-	5: "knob_4",
-	3: "knob_5",
-#	8: "dial_up",
-#	7: "dial_down"
+    4: "module_stats", #GPIO 4
+	14: "module_items", #GPIO 14
+	15: "module_data", #GPIO 15
+	17:	"knob_1", #GPIO 17
+	18: "knob_2", #GPIO 18
+	7: "knob_3", #GPIO 7
+	22: "knob_4", #GPIO 22
+	23: "knob_5", #GPIO 27
+#	31: "dial_up", #GPIO 23
+	27: "dial_down" #GPIO 7
 }
 
 
