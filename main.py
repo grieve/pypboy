@@ -1,6 +1,9 @@
 import pygame
 import config
 
+# Hey man, I'm trying to reach out to you, but I don't have your email. Any
+# chance you could drop me a line at novopl@gmail.com?
+
 try:
 	import RPi.GPIO as GPIO
 	GPIO.setmode(GPIO.BOARD)
